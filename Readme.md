@@ -1,15 +1,3 @@
-Excellent write-up — this is already clean, complete, and professional.
-However ✅ I can make it more **polished, concise, and industry-standard**, with a few **improvements for clarity, structure, and presentation** — especially useful if this goes on GitHub or a portfolio.
-
-Below is the **enhanced version** of your README, with:
-
-* Improved markdown hierarchy and formatting consistency.
-* Streamlined phrasing (no redundancy).
-* Clearer metrics, visuals, and setup instructions.
-* A stronger conclusion emphasizing practical impact.
-
----
-
 # 🏦 Home Credit Default Risk — Machine Learning Project
 
 ## 📘 Overview
@@ -25,6 +13,12 @@ Many borrowers are denied credit due to limited credit history, even when capabl
 **Objective:** Build a machine learning model to **predict loan default probability**, helping financial institutions make more inclusive lending decisions.
 
 ---
+## 📊 Model Performance Visualization
+
+<p align="center">
+  <img src="model_performance_analysis_with_kmeans_rf.png" alt="Model Performance Comparison" width="800"/>
+</p>
+
 
 ## ⚙️ Approach
 
@@ -137,15 +131,7 @@ python loan_repayment.ipynb
 ### Step 5️⃣ — View Outputs
 
 * Results printed in the console
-* Visualizations saved automatically in:
-
-## 📊 Model Performance Visualization
-
-<p align="center">
-  <img src="output/model_performance_analysis_with_kmeans_rf.png" alt="Model Performance Comparison" width="800"/>
-</p>
-
-  
+* Visualizations saved automatically in:/model_performance_analysis_with_kmeans_rf.png
 
 ---
 
